@@ -599,25 +599,16 @@ select:focus-visible {
   line-height: 1.35;
   text-align: left;
 }
-#aboutDiaryPanel a.score-guide-question {
-  display: block;
-  text-decoration: none;
-}
-#aboutDiaryPanel a.score-guide-question::after {
-  content: "→";
-  display: inline-block;
-  margin-left: 0.45em;
-  vertical-align: 0.12em;
-  transition: transform 0.18s;
-}
-#aboutDiaryPanel a.score-guide-question:hover,
-#aboutDiaryPanel a.score-guide-question:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-#aboutDiaryPanel a.score-guide-question:hover::after,
-#aboutDiaryPanel a.score-guide-question:focus-visible::after {
-  transform: translateX(4px);
+#aboutDiaryPanel .score-guide-question--inline {
+  display: inline;
+  margin: 0;
+  font-size: 1em;
+  font-weight: 600;
+  line-height: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  text-transform: none;
+  color: #6fd2ff;
 }
 .score-guide-scale {
   padding: 0.62rem 0 1.08rem;
